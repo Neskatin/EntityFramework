@@ -2,9 +2,9 @@ using System.IO.Compression;
 
 namespace SecureHive.EntityFramework.Utils;
 
-public static class CompressUtils
+public static class GZipCompression
 {
-    public static byte[] GZipCompressBytes(byte[] bytes)
+    public static byte[] Compress(byte[] bytes)
     {
         using var output = new MemoryStream();
         using (var gzip = new GZipStream(output, CompressionMode.Compress))
@@ -19,7 +19,7 @@ public static class CompressUtils
         return result;
     }
 
-    public static byte[] GZipDecompressBytes(byte[] compressedData)
+    public static byte[] Decompress(byte[] compressedData)
     {
         using var input = new MemoryStream(compressedData);
         using var gzip = new GZipStream(input, CompressionMode.Decompress);

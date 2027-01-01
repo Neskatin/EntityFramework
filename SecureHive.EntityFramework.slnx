@@ -39,6 +39,5 @@
   </Folder>
   <Folder Name="/tests/">
     <File Path="tests\Directory.Build.props" />
-    <Project Path="tests/SecureHive.EntityFramework.Test/SecureHive.EntityFramework.Test.csproj" />
   </Folder>
 </Solution>

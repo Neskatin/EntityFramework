@@ -1,3 +1,5 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-
+  <ItemGroup>
+    <ProjectReference Include="..\SecureHive.EntityFramework\SecureHive.EntityFramework.csproj" />
+  </ItemGroup>
 </Project>

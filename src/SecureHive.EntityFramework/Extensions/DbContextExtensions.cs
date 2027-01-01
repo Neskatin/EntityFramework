@@ -17,7 +17,7 @@ public static class DbContextExtensions
 
     public static async ValueTask<List<TEntity>> FindAsync<TEntity, TIdentifier>(
         this DbSet<TEntity> set,
-        List<TIdentifier> ids,
+        IReadOnlyList<TIdentifier> ids,
         CancellationToken cancellationToken = default
     )
         where TEntity : class, IEntity<TIdentifier>
@@ -48,7 +48,7 @@ public static class DbContextExtensions
 
     public static async ValueTask<List<TEntity>> FindUnfilteredAsync<TEntity, TIdentifier>(
         this DbSet<TEntity> set,
-        List<TIdentifier> ids,
+        IReadOnlyList<TIdentifier> ids,
         CancellationToken cancellationToken = default
     )
         where TEntity : class, IEntity<TIdentifier>
